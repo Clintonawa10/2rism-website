@@ -1,0 +1,521 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>2rism</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+  </head>
+
+  <body>
+    <!-- top section -->
+    <div class="top-section">
+      <!-- Navbar  -->
+      <nav>
+        <!-- logo image -->
+        <img class="logo-img" src="images/logo.png" alt="logo" />
+
+        <!-- nav links  -->
+        <ul class="nav-links-container">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">hotels</a></li>
+          <li><a href="#">restaurants</a></li>
+          <li><a href="#">tours</a></li>
+          <li><a href="#">destinations</a></li>
+          <li><a href="#">activities</a></li>
+          <li><a href="#">contact</a></li>
+        </ul>
+
+        <!-- Profile display -->
+        <div class="profile-display">
+          <!-- left side -->
+          <div class="left-side">
+            <h4>Hello,</h4>
+            <h3>Chinedu Okeke</h3>
+          </div>
+
+          <!-- right side -->
+          <div class="right-side">
+            <img src="images/dog.jpg" alt="" />
+            <span class="dot"> </span>
+          </div>
+        </div>
+
+        <button id="menuBtn"><i class="bi bi-list"></i></button>
+      </nav>
+
+      <!-- mobile menu -->
+      <div class="mobile-menu" id="mobileMenu">
+        <button id="closeBtn">Close btn</button>
+
+        <ul class="menu-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">hotels</a></li>
+          <li><a href="#">restaurants</a></li>
+          <li><a href="#">tours</a></li>
+          <li><a href="#">destinations</a></li>
+          <li><a href="#">activities</a></li>
+          <li><a href="#">contact</a></li>
+        </ul>
+
+        <div class="menu-profile-display">
+          <!-- left side -->
+          <div class="left-side">
+            <h4>Hello,</h4>
+            <h3>Chinedu Okeke</h3>
+          </div>
+
+          <!-- right side -->
+          <div class="right-side">
+            <img src="images/dog.jpg" alt="" />
+            <span class="dot"> </span>
+          </div>
+        </div>
+      </div>
+
+      <!-- hero section -->
+      <section class="hero-section">
+        <h1>Discover the most engaging places</h1>
+
+        <button>Discover on 3D globe</button>
+
+        <div class="search-wrapper">
+          <!-- group 1 -->
+          <div class="search-wrapper-group">
+            <span><i class="bi bi-geo-alt-fill"></i> </span>
+
+            <div class="search-wrapper-group-right">
+              <h4>Location</h4>
+              <h2>Explore nearby destinations</h2>
+            </div>
+          </div>
+
+          <!-- group 2 -->
+          <div class="search-wrapper-group">
+            <span><i class="bi bi-bicycle"></i> </span>
+
+            <div class="search-wrapper-group-right">
+              <h4>Location</h4>
+              <h2>Explore nearby destinations</h2>
+            </div>
+          </div>
+
+          <!-- group 3 -->
+          <div class="search-wrapper-group">
+            <span><i class="bi bi-calendar-date"></i> </span>
+
+            <div class="search-wrapper-group-right">
+              <h4>Location</h4>
+              <h2>Explore nearby destinations</h2>
+            </div>
+          </div>
+
+          <!-- group 4 -->
+          <div class="search-wrapper-group">
+            <span><i class="bi bi-person"></i> </span>
+
+            <div class="search-wrapper-group-right">
+              <h4>Location</h4>
+              <h2>Explore nearby destinations</h2>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- bottom section -->
+    <!-- popular destinations -->
+    <section id="popular_des">
+      <h2>Popular destinations</h2>
+
+      <div id="destinations"></div>
+    </section>
+  </body>
+</html>
+
+<script src="script.js"></script>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #ffffff;
+  position: relative;
+}
+
+.top-section {
+  background-color: #131313;
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  overflow: hidden;
+  background-image: url("images/bg-image.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+nav {
+  width: 85%;
+  padding: 10px 16px;
+  margin: 10px auto 0px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  color: white;
+  font-family: "Poppins", sans-serif;
+}
+
+.nav-links-container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  list-style: none;
+}
+
+.nav-links-container a {
+  font-size: 14px;
+  color: #ffffff;
+  text-decoration: none;
+  opacity: 40%;
+}
+
+.nav-links-container a:hover {
+  opacity: 100%;
+  transition: 0.2s ease-in-out;
+}
+
+.profile-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.profile-display .left-side {
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.profile-display .left-side h4 {
+  font-size: 14px;
+  color: #ffffff;
+  opacity: 40%;
+}
+
+.profile-display .left-side h3 {
+  font-size: 14px;
+  color: #ffffff;
+}
+
+.profile-display .right-side {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.profile-display .right-side img {
+  width: 100%;
+  height: 100%;
+  object-position: center;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.dot {
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background-color: red;
+  z-index: 20;
+  display: block;
+  position: absolute;
+  top: 0;
+  right: 20%;
+}
+
+#menuBtn {
+  display: none;
+}
+
+.mobile-menu {
+  width: 100%;
+  background-color: white;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  transform: translateY(-100%);
+  transition: 0.3s ease-in-out;
+  padding: 40px 26px;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 40px;
+}
+
+#closeBtn {
+  margin-left: auto;
+}
+
+.menu-links {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  list-style: none;
+  flex-direction: column;
+}
+
+.menu-links a {
+  font-size: 22px;
+  color: #131313;
+  text-decoration: none;
+}
+
+.menu-links a:hover {
+  color: #322f2f;
+  transition: 0.2s ease-in-out;
+}
+
+.menu-profile-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.menu-profile-display .left-side {
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.menu-profile-display .left-side h4 {
+  font-size: 14px;
+  color: #131313;
+}
+
+.menu-profile-display .left-side h3 {
+  font-size: 14px;
+  color: #131313;
+}
+
+.menu-profile-display .right-side {
+  position: relative;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.menu-profile-display .right-side img {
+  width: 100%;
+  height: 100%;
+  object-position: center;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.hero-section {
+  width: 100%;
+  height: 80vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 30px;
+  font-family: "Poppins", sans-serif;
+  padding-right: 20px;
+  padding-left: 20px;
+}
+
+.hero-section h1 {
+  font-size: 48px;
+  text-align: center;
+}
+
+.hero-section button {
+  background-color: #7b61ff;
+  border-radius: 12px;
+  padding: 24px;
+  color: white;
+  font-size: 20px;
+  outline: none;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 10%;
+}
+
+.search-wrapper {
+  width: fit-content;
+  background-color: white;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  padding: 16px;
+  border-radius: 20px;
+}
+
+.search-wrapper-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.search-wrapper-group h4 {
+  color: #979797;
+  font-size: 14px;
+}
+
+.search-wrapper-group h2 {
+  font-size: 16px;
+}
+
+#popular_des {
+  width: 100%;
+  padding: 70px 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+#destinations {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.destination_card {
+  width: 100%;
+  height: 350px;
+}
+
+.destination_card img {
+  width: 100%;
+  height: 80%;
+}
+
+/* media queries  */
+@media (max-width: 768px) {
+  nav {
+    width: 100%;
+  }
+
+  .logo-img {
+    width: 60px;
+  }
+
+  .nav-links-container {
+    display: none;
+  }
+
+  .profile-display {
+    display: none;
+  }
+
+  #menuBtn {
+    display: block;
+  }
+}
+
+const menuButton = document.getElementById("menuBtn")
+const mobileMenu = document.getElementById("mobileMenu")
+const closebutton = document.getElementById("closeBtn")
+const destinationsDisplay = document.getElementById("destinations")
+
+menuButton.addEventListener("click", () => {
+    mobileMenu.style.transform = "translateY(0%)"
+})
+
+
+closebutton.addEventListener("click", () => {
+    mobileMenu.style.transform = "translateY(-100%)"
+})
+
+
+
+
+// popular places array
+// ==================== POPULAR DESTINATIONS ====================
+
+const destinations = [
+
+    {
+        name: "Big Sur",
+        location: "California, USA",
+        image: "images/dog.jpg"
+    },
+
+    {
+        name: "Prescott",
+        location: "Arizona, USA",
+        image: "images/dog.jpg"
+    },
+
+    {
+        name: "Fort Myers",
+        location: "Florida, USA",
+        image: "images/dog.jpg"
+    },
+
+    {
+        name: "Tucson",
+        location: "Arizona, USA",
+        image: "images/dog.jpg"
+    },
+
+    {
+        name: "St. Joseph",
+        location: "Michigan, USA",
+        image: "images/dog.jpg"
+    },
+
+    {
+        name: "Madrid",
+        location: "Spain",
+        image: "images/dog.jpg"
+    }
+
+]
+
+
+destinationsDisplay.innerHTML = destinations
+    .slice(0, 4)
+    .map(d => `
+<div class="destination_card" >
+<img src="${d.image}" alt="${d.name} image" />
+<h4> ${d.name} </h4>
+<h5> ${d.location} </h5>
+</div>
+    `).join(" ")
+
+
+// tour guides array
+const products = 
+${Array.from(length: prouct.rating, (_, index) =>
+(
+  `<span key={index}>
+    <i class="bi bi-star-fill"></i>
+  </span>
+)).join("")}
