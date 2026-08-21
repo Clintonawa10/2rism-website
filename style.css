@@ -237,6 +237,10 @@ nav{
   font-size: 16px;
 }
 
+.theBottom {
+  width: 100%;
+}
+
 #popular_des {
   width: 100%;
   padding: 70px 120px;
@@ -263,17 +267,18 @@ nav{
 
 .travel-tips {
   display: grid;
-  background-color: rgb(151, 142, 19);
-  grid-template-columns: 100px 1fr 750px;
-  grid-template-rows: 80px 1fr 60px;
+  /* background-color: rgb(151, 142, 19); */
+  grid-template-columns: 0px 0fr 650px;
+  grid-template-rows: 70px 1fr 60px;
   grid-template-areas: 
   "part1"
   "part2";
   gap: 15px;
   height: 70vh;
-  padding: 20px;
+  padding: 10px;
   justify-content: space-between;
 }
+
 .part1 {
  display: flex;
  gap: 20px;
@@ -285,7 +290,7 @@ nav{
 .travel-tips .imagePart{
   height: 400px;
   width: 320px;
-background-color: #aa3535;
+/* background-color: #aa3535; */
 
 }
 
@@ -293,7 +298,7 @@ background-color: #aa3535;
 .travel-tips .textPart{
   height: 400px;
   width: 320px;
-  background-color: #7b61ff;
+  /* background-color: #7b61ff; */
 }
 
 #Popular {
@@ -312,6 +317,11 @@ background-color: #aa3535;
   gap: 30px;
 }
 
+#star {
+  color:yellow;
+  
+}
+
 #theBody3 {
    display: flex;
   flex-direction: row;
@@ -324,6 +334,19 @@ background-color: #aa3535;
   gap: 30px;
 }
 
+.read {
+  color: purple;
+  background-color: rgba(238, 232, 238, 0.322);
+  height: 30px;
+  width: 100px;
+  display: flex;
+  border-radius: 17%;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin-left: auto;
+}
+
 footer {
   background-color: #e6e6e6e3;
   padding: 30px 80px;
@@ -332,6 +355,7 @@ footer {
   justify-content: center;
   gap: 50px;
   padding: 50px;
+  width: 100%;
 }
 
 .theFooter {
@@ -380,6 +404,20 @@ color: #857e7e;
   align-items: start;
   list-style: none;
 }
+.arrow {
+  background-color: purple;
+  display: flex;
+  flex-direction: row;
+  border-radius: 20%;
+  height: 50px;
+  width: 50px;
+  color: white;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 2px 2px;
+
+}
 
 
 
@@ -402,10 +440,66 @@ color: #857e7e;
   }
 
   #menuBtn {
-    display: block;
-    background-color: #131313;
+    display: flex;
+    border-radius: 20%;
+    color: white;
+    width: 22px;
+    background-color: #13131385;
     
   }
+  
+.search-wrapper-group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+
+  
+.theFooter {
+  width: 100%;
+  display: block;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  font-family:"Poppins" , sans-serif;
+}
+
+
+#Popular {
+  display: flex;
+  gap: 4%;
+  flex-wrap: wrap;
+
+ 
+}
+
+
+#theBody2 {
+   display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+/* 
+#theBody3 {
+   display: block;
+  gap: 30px;
+} */
+ .travel-tips {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: fit-content;
+  height: 140vh;
+ }
+
+#theBody4 {
+   display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
 
   
 }

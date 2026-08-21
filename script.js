@@ -112,7 +112,7 @@ theHotel.innerHTML = Hotel
      ${Array.from({ length: Hotel.rating}, (_, index)=>
      `
      <span key ={index}>
-     <i class="bi bi-star-fill"></i>
+     <i id="star" class="bi bi-star-fill"></i>
      </span>`
 )}
      </div>
